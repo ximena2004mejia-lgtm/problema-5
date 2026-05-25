@@ -1,6 +1,4 @@
 # problema-5
-
-
 # Matriz:
 # [Nombre del recurso, Lunes, Martes, Miércoles, Jueves, Viernes]
 recursos = [
